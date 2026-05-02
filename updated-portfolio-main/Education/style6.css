@@ -1,0 +1,158 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+body {
+    color: white;
+    background: url('about back.jpg') no-repeat center center/cover;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+nav {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    z-index: 1000;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a855f7;
+}
+
+/* DROPDOWN */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 35px;
+    left: 0;
+    min-width: 150px;
+    background: rgba(0, 0, 0, 0.9);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 10px;
+    font-size: 15px;
+}
+
+.dropdown-menu a:hover {
+    background: #a855f7;
+    color: black;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* MAIN CONTAINER */
+.container {
+    padding: 120px 20px 60px; /* space for fixed navbar */
+}
+
+/* MAIN TITLE */
+.main-title {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 50px;
+    color: #a855f7;
+}
+
+/* EACH EDUCATION BLOCK */
+.education-block {
+    margin-bottom: 70px;
+}
+
+/* GRADE TITLE */
+.grade-title {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.grade-title span {
+    color: #a855f7;
+}
+
+/* ROW LAYOUT */
+.info-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+/* ALTERNATING LEFT-RIGHT */
+.education-block:nth-child(even) .info-item {
+    flex-direction: row-reverse;
+}
+
+/* 🔥 NEON CARD STYLE */
+.box {
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+
+    /* Glow */
+    box-shadow: 0 0 20px rgba(132, 0, 255, 0.4);
+
+    transition: 0.4s ease;
+}
+
+/* HOVER EFFECT */
+.box:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow:
+        0 0 30px rgba(132, 0, 255, 0.8),
+        0 0 70px rgba(132, 0, 255, 0.5);
+}
+
+/* IMAGE */
+.image-box img {
+    width: 200px;
+    border-radius: 12px;
+
+}
+
+/* TEXT */
+.text-box {
+    max-width: 400px;
+    line-height: 1.6;
+}
+
+/* 📱 MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .info-item {
+        flex-direction: column !important;
+        text-align: center;
+    }
+
+    .image-box img {
+        width: 170px;
+    }
+}

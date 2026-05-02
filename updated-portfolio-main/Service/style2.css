@@ -1,0 +1,170 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+nav{
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    z-index: 1000;
+}
+
+/* NAV LINKS */
+nav a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav a.active,
+nav a:hover{
+    color: rgb(132, 0, 255);
+}
+
+/* DROPDOWN */
+nav .dropdown{
+    position: relative;
+    display: inline-block;
+}
+
+/* DROPDOWN MENU (HIDDEN) */
+nav .dropdown-menu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 160px;
+    background: rgba(0,0,0,0.85);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+/* DROPDOWN LINKS */
+nav .dropdown-menu a{
+    display: block;
+    padding: 10px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* HOVER EFFECT */
+nav .dropdown-menu a:hover{
+    background: rgb(132, 0, 255);
+    color: #000;
+}
+
+/* SHOW DROPDOWN ON HOVER */
+nav .dropdown:hover .dropdown-menu{
+    display: block;
+}
+
+/* BACKGROUND */
+.background{
+    position: relative;
+    min-height: 100vh;
+    background: url('about back.jpg') no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* DARK OVERLAY */
+.overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+}
+
+/* SECTION */
+.section{
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    width: 100%;
+    padding: 80px 20px;
+}
+
+/* HEADING */
+.heading{
+    font-size: 40px;
+    color: #fff;
+    margin-bottom: 50px;
+}
+
+.heading span{
+    color: rgb(132, 0, 255);
+}
+
+/* SERVICES CONTAINER */
+.services-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/* SERVICE CARD */
+.services-box{
+    width: 400px;
+    padding: 50px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    text-align: center;
+    color: #fff;
+    transition: 0.3s;
+}
+
+/* HOVER */
+.services-box:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px rgb(132, 0, 255);
+}
+
+/* ICON */
+.services-box i{
+    font-size: 50px;
+    color: rgb(132, 0, 255);
+    margin-bottom: 15px;
+}
+
+/* TITLE */
+.services-box h3{
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+/* TEXT */
+.services-box p{
+    font-size: 14px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* BUTTON */
+.btn{
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 25px;
+    background: rgb(132, 0, 255);
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    box-shadow: 0 0 15px cyan;
+}

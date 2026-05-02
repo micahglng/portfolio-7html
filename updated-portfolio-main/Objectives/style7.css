@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+body{
+    color: #fff;
+    background: url('about back.jpg') no-repeat center center;
+    background-size: cover;
+}
+
+/* HEADER */
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 9%;
+    align-items: center;
+
+    z-index: 100;
+}
+
+/* NAV */
+nav{
+    display: flex;
+    justify-content: center; /* centers horizontally */
+    align-items: center;
+}
+
+/* NAV LINKS */
+nav a{
+    font-size: 18px;
+    color: #fff;
+    margin-left: 25px;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a.active{
+    color: rgb(132, 0, 255);
+}
+
+/* DROPDOWN */
+.dropdown{
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-menu{
+    display: none;
+    position: absolute;
+    background-color: #1a1a1a;
+    margin-top: 10px;
+    padding: 10px;
+    min-width: 150px;
+}
+
+.dropdown-menu a{
+    display: block;
+    margin: 0;
+    padding: 10px;
+    color: white;
+}
+
+.dropdown-menu a:hover{
+    color: rgb(132, 0, 255);
+}
+
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+
+/* CARD */
+.card{
+    width: 600px;
+    background-color:rgb(132, 0, 255);
+    border-radius: 15px;
+    color: #1a1a1a;
+
+    margin: 150px auto;
+    padding: 100px;
+    text-align: center;
+
+    box-shadow: 0 0 20px rgba(132, 0, 255, 0.5); /* purple glow */
+}
+
+/* TEXT */
+.card-title{
+    margin-bottom: 10px;
+}
+
+.card-text{
+    font-size: 18px;
+    font-family: sans-serif;
+    text-align: justify;  /* makes both sides straight */
+    line-height: 1.6;     /* adds spacing between lines */
+}
+/* TABLET */
+@media (max-width: 768px){
+    
+    nav a{
+        font-size: 16px;
+        margin-left: 10px;
+    }
+
+    .card{
+        width: 80%;
+        margin: 120px auto;
+        padding: 40px;
+    }
+
+    .card-text{
+        font-size: 13px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 480px){
+
+    header{
+        padding: 10px;
+    }
+
+    nav{
+        display: block;
+    }
+
+    nav a{
+        display: block;
+        margin: 10px 0;
+        font-size: 14px;
+    }
+
+    .dropdown{
+        display: block;
+    }
+
+    .card{
+        width: 90%;
+        margin: 140px auto;
+        padding: 20px;
+    }
+
+    .card-title{
+        font-size: 18px;
+    }
+
+    .card-text{
+        font-size: 12px;
+    }
+}
